@@ -10,6 +10,8 @@
   <link rel="icon" href="../fresh.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="study-tracks.css">
+  <link rel="stylesheet" href="maths-frequency/panel.css">
+  <script type="module" src="maths-frequency/panel.mjs"></script>
 <link rel="stylesheet" href="../fresh-subject-header.css?v=1">
 </head>
 <body class="track-page">
@@ -26,6 +28,7 @@
     <p class="eyebrow">Maths &amp; technology</p>
     <h1>Mathematics</h1>
     <p>Choose an IGCSE revision course or practise for maths competitions.</p>
+    <a class="track-secondary" href="#past-paper-frequency">See IGCSE past-paper frequency</a>
   </div>
   <span class="symbol" aria-hidden="true">∑</span>
 </section>
@@ -58,9 +61,36 @@
     </li>
   </ul>
 </section>
+<section class="track-section maths-frequency" id="past-paper-frequency" aria-labelledby="frequency-title">
+  <h2 id="frequency-title">Past-paper frequency</h2>
+  <p>See which Cambridge IGCSE Maths (0580) skills came up in the papers reviewed by Fresh. Use the figures to plan revision alongside the full syllabus.</p>
+  <div class="frequency-filters" hidden>
+    <label>Tier
+      <select name="tier"><option value="extended">Extended</option><option value="core">Core</option></select>
+    </label>
+    <label>Exam format
+      <select name="period"><option value="current">2025 onward</option><option value="previous">2022–2024</option></select>
+    </label>
+    <label>Paper
+      <select name="component"><option value="">All papers</option></select>
+    </label>
+    <label>Find a skill
+      <input type="search" name="skill" placeholder="e.g. fractions">
+    </label>
+  </div>
+  <p class="frequency-status" role="status"></p>
+  <noscript><p>Enable JavaScript to filter past-paper frequencies.</p></noscript>
+  <details class="frequency-coverage" hidden>
+    <summary>Reviewed papers and how we count</summary>
+    <p>Each paper variant counts once per skill. A question part counts when it directly assesses the skill. A part can assess more than one skill. The sample uses released February/March papers listed below. Other sittings and years are outside this sample. Historical frequency cannot predict what will appear in your exam.</p>
+    <ul></ul>
+    <a href="https://www.cambridgeinternational.org/Images/662466-2025-2027-syllabus.pdf">Cambridge 0580 syllabus</a>
+  </details>
+  <div class="frequency-results"></div>
+</section>
 <div class="study-layout">
   <nav class="contents" aria-label="On this page">
-    <p class="eyebrow">ON THIS PAGE</p><ol><li><a href="#topic-1">Linear equations</a></li><li><a href="#topic-2">Right-angled trigonometry</a></li><li><a href="#topic-3">Probability</a></li></ol>
+    <p class="eyebrow">ON THIS PAGE</p><ol><li><a href="#past-paper-frequency">Past-paper frequency</a></li><li><a href="#topic-1">Linear equations</a></li><li><a href="#topic-2">Right-angled trigonometry</a></li><li><a href="#topic-3">Probability</a></li></ol>
     <a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/cambridge-igcse/subjects/">Find your syllabus ↗</a>
   </nav>
   <section class="study" aria-labelledby="revision">

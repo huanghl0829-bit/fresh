@@ -147,6 +147,10 @@ export async function render(view, ctx) {
         h('h1', null, 'Topics'),
         h('p', {class: 'lead'}, course ? `Everything on ${course.exams.join(' + ')} · ${course.tier}. ${ready === all.length ? `${plural(all.length, 'topic')}, each with a video, notes and practice.` : ready ? `${ready} of ${all.length} topics have the new videos and practice so far.` : 'Topics are being rebuilt with videos and new practice — they appear here as they are ready.'}` : 'Every topic on MathQuest. Choose a course to see just yours.')),
       course ? null : h('button', {type: 'button', class: 'btn btn-primary', on: {click: () => ctx.openCourse()}}, 'Choose a course')),
+    course?.code === '0580' ? h('p', null, h('a', {
+      href: `../mathematics.html?tier=${course.track === 'nurture' ? 'core' : 'extended'}#past-paper-frequency`,
+      class: 'btn'
+    }, 'Past-paper frequency')) : null,
     h('div', {class: 'filters card'},
       h('div', {class: 'filters-row'}, h('div', {class: 'input-icon'}, icon('search', 18), q), unitSel),
       tiers.length > 1 ? h('div', {class: 'filters-row'}, h('span', {class: 'filters-label'}, 'Tier'), tierRow) : null,

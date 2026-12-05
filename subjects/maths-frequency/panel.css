@@ -1,0 +1,80 @@
+.maths-frequency {
+  scroll-margin-top: 5rem;
+}
+
+.frequency-filters:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: .75rem;
+  margin-top: 1rem;
+}
+
+.frequency-filters label {
+  display: grid;
+  gap: .3rem;
+  font-weight: 600;
+}
+
+.frequency-filters :is(select, input) {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: .45rem .6rem;
+  font: inherit;
+  color: inherit;
+  background: var(--white, Canvas);
+  border: 1px solid var(--line, GrayText);
+  border-radius: .45rem;
+}
+
+.frequency-count,
+.frequency-status {
+  font-variant-numeric: tabular-nums;
+}
+
+.frequency-coverage {
+  padding: .6rem 0 1rem;
+}
+
+.maths-frequency summary {
+  cursor: pointer;
+}
+
+.frequency-results {
+  display: grid;
+  gap: 1rem;
+}
+
+.frequency-topic {
+  border: 1px solid var(--line, GrayText);
+  border-radius: .65rem;
+  padding: .85rem 1rem;
+}
+
+.frequency-topic h3 {
+  margin: 0 0 .35rem;
+}
+
+.frequency-skill {
+  padding: .55rem 0;
+  border-top: 1px solid var(--line, GrayText);
+  overflow-wrap: anywhere;
+}
+
+.frequency-skill-line {
+  display: inline-flex;
+  gap: .15rem .85rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+  max-width: calc(100% - 1.2rem);
+}
+
+.frequency-skill > a,
+.frequency-skill ul {
+  font-size: .9em;
+}
+
+.maths-frequency a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
